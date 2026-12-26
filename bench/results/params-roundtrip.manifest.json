@@ -1,25 +1,25 @@
 {
   "bench": "params-roundtrip",
-  "generated_at": "2026-09-17T22:42:44.302Z",
-  "commit": "962f449bc850851f4f656f3f16e876c69c53bca5",
-  "working_tree_dirty": true,
-  "source_digest": "83608ddcbf35d7cd3371cdc7a2a4d345f75ba3cdf89c8f56bd9c30d2c8beabc0",
-  "source_files": 80,
+  "generated_at": "2026-12-26T03:53:16.849Z",
+  "commit": "ad963dfcb2739220008c01524f73d6a834c56462",
+  "working_tree_dirty": false,
+  "source_digest": "cd8c5c2e1e5aacda42e0874882ebba296f5527df7575078c766054fb6b79acc8",
+  "source_files": 86,
   "source_roots": [
     "bench",
     "js",
     "sw.js"
   ],
   "environment": {
-    "node_version": "v22.22.2",
-    "v8_version": "12.4.254.21-node.39",
+    "node_version": "v22.24.0",
+    "v8_version": "12.4.254.21-node.57",
     "platform": "linux",
     "arch": "x64",
     "os_name": "Linux",
-    "os_release": "6.18.44-fc-v33",
+    "os_release": "6.18.44-fc-v5705",
     "cpu_model": "Intel(R) Xeon(R) Processor @ 2.10GHz",
     "cpu_count": 4,
-    "total_memory_bytes": 16877793280
+    "total_memory_bytes": 16868499456
   },
   "parameters": {
     "seed": 20240917,
